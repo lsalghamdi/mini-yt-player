@@ -12,7 +12,7 @@ You can either run the .exe alone or .py file with some packages.
 
 ### Running the .exe file
 
-You can download the .exe and run it without downloading anything else. A small window will show up that will prompt you to paste a YT link.
+You can download the `MiniPlayer.exe` from the [Releases page](https://github.com/lsalghamdi/mini-yt-player/releases) and run it without downloading anything else. A small window will show up that will prompt you to paste a YT link.
 
 ### Running the .py file
 
