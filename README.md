@@ -4,9 +4,11 @@ For the unlucky ones who have one monitor. Run this program, paste a YouTube lin
 plays in a small window that stays on top of all your other windows, so you can
 watch while you work on something else.
 
-<img width="2559" height="1439" alt="image" src="https://github.com/user-attachments/assets/0b90b8c1-bb39-462e-a384-1d427bf47c67" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/0b90b8c1-bb39-462e-a384-1d427bf47c67" />
 
 ## How to run
+
+You can either run the .exe alone or .py file with some packages.
 
 ### Running the .exe file
 
